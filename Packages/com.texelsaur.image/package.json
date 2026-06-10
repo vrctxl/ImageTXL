@@ -1,0 +1,17 @@
+{
+  "name": "com.texelsaur.image",
+  "displayName": "TXL - ImageTXL",
+  "author": {
+    "name": "Texelsaur",
+    "email": "",
+    "url": "https://texelsaurus.com"
+  },
+  "version": "1.0.0",
+  "description": "Scripts and prefabs for image / texture downloading and management.",
+  "gitDependencies": {},
+  "vpmDependencies": {
+    "com.texelsaur.common": "^1.0.0"
+  },
+  "legacyFolders": {},
+  "legacyFiles": {}
+}
