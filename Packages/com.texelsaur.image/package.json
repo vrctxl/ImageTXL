@@ -10,7 +10,7 @@
   "description": "Scripts and prefabs for image / texture downloading and management.",
   "gitDependencies": {},
   "vpmDependencies": {
-    "com.texelsaur.common": "^1.0.0"
+    "com.texelsaur.common": "^2.0.0"
   },
   "legacyFolders": {},
   "legacyFiles": {}
